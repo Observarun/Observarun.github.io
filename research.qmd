@@ -1,0 +1,17 @@
+---
+title: "Research & Projects"
+---
+
+## Current Research
+Here is a summary of my academic or professional research.
+
+## Projects
+Here are some repositories I have worked on:
+
+### [Project Name 1](https://github.com/Observarun/project1)
+* **Tools:** Python, Pandas, Scikit-Learn
+* **Description:** An analysis of housing market trends using machine learning.
+
+### [Project Name 2](https://github.com/Observarun/project2)
+* **Tools:** R, Shiny
+* **Description:** An interactive dashboard for tracking global temperatures.

@@ -1,0 +1,37 @@
+[
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research & Projects",
+    "section": "",
+    "text": "Here is a summary of my academic or professional research."
+  },
+  {
+    "objectID": "research.html#current-research",
+    "href": "research.html#current-research",
+    "title": "Research & Projects",
+    "section": "",
+    "text": "Here is a summary of my academic or professional research."
+  },
+  {
+    "objectID": "research.html#projects",
+    "href": "research.html#projects",
+    "title": "Research & Projects",
+    "section": "Projects",
+    "text": "Projects\nHere are some repositories I have worked on:\n\nProject Name 1\n\nTools: Python, Pandas, Scikit-Learn\nDescription: An analysis of housing market trends using machine learning.\n\n\n\nProject Name 2\n\nTools: R, Shiny\nDescription: An interactive dashboard for tracking global temperatures."
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact Me",
+    "section": "",
+    "text": "Feel free to reach out for collaborations or questions.\n\nEmail: sethi065@umn.edu\nTwitter: @yourhandle"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Welcome",
+    "section": "",
+    "text": "Hello, I’m Varun Sethi.\nI am an Applied Economist and Data Scientist passionate about open-source tools.\n\nI study behavioral economics.\nI teach data visualization using R and Python.\nI build accessible web applications.\n\nCheck out my GitHub Profile to see my latest commits."
+  }
+]

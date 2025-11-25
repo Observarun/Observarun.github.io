@@ -1,0 +1,23 @@
+---
+title: "Welcome"
+about:
+  template: jolla
+  image: profile.jpg # Place a profile.jpg in your folder or remove this line
+  links:
+    - icon: github
+      text: Github
+      href: https://github.com/your-username
+    - icon: linkedin
+      text: LinkedIn
+      href: https://linkedin.com/in/your-profile
+---
+
+# Hello, I’m Varun Sethi.
+
+I am an **Applied Economist** and **Data Scientist** passionate about open-source tools.
+
+* I **study** behavioral economics.
+* I **teach** data visualization using R and Python.
+* I **build** accessible web applications.
+
+Check out my [GitHub Profile](https://github.com/Observarun) to see my latest commits.
